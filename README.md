@@ -2,28 +2,30 @@
 <h1 align="center">👋 Hi, I'm Akinlawon Dada</h1>
 
 <p align="center">
-  <b>Blockchain Developer | Smart Contract Engineer | Automation Architect</b><br>
-  Passionate about building secure, scalable, and intelligent Web3 systems.
+  <b>Cloud & DevOps Engineer | Backend Developer | Blockchain Developer</b><br>
+  Passionate about building secure, scalable, and reliable cloud systems.
 </p>
 
 ---
 
 ### 🌟 About Me
 
- I'm a **Blockchain Developer** with strong focus on **smart contract design**, **on-chain automation**, and **secure Web3 infrastructure**.  
-My mission is to create technology that makes blockchain interactions **simpler, faster, and safer** for everyone.  
+I'm a **Cloud and DevOps-focused engineer** building reliable infrastructure, automated deployments, and scalable backend services.
 
-I blend **technical precision** with **creative problem-solving**, building everything from  
- contract systems and wallet automation → to  security-focused backend services.  
+I enjoy designing repeatable workflows, improving system reliability, and reducing the operational effort required to deliver and maintain software. My experience with automation and secure backend systems also extends to blockchain applications and smart contract infrastructure.
+
+My goal is to create technology that is **easy to deploy, simple to operate, and resilient in production**.
 
 ---
 
 ### 💼 What I Do
 
--  **Smart Contract Engineering** — Solidity, EVM architecture, and decentralized logic.  
--  **Automation & Monitoring** — Node.js & Python systems that track, analyze, and act in real time.  
--  **Web3 Integration** — Connecting smart contracts to user-friendly frontends (React, Ethers.js).  
--  **Security & Optimization** — Gas-efficient coding, signature verification (EIP-712), and exploit prevention.  
+- **Cloud Infrastructure** — Building scalable environments with Linux, virtual machines, networking, containers, and managed cloud services.
+- **DevOps Automation** — Designing CI/CD pipelines, infrastructure-as-code workflows, deployments, monitoring, and backups.
+- **Containerization & Orchestration** — Packaging applications with Docker and exploring Kubernetes-based deployments.
+- **Backend Engineering** — Developing Node.js and Python services with PostgreSQL and MongoDB.
+- **Reliability & Security** — Improving observability, access control, system performance, and secure server configurations.
+- **Blockchain Development** — Building smart contracts and Web3 integrations where on-chain systems add value.
 
 ---
 
@@ -31,12 +33,15 @@ I blend **technical precision** with **creative problem-solving**, building ever
 
 | Category | Tools & Frameworks |
 |-----------|--------------------|
-| **Languages** | Solidity, JavaScript, Python, Bash |
-| **Frameworks** | Hardhat, Foundry, Express.js, Telethon |
+| **Languages** | Python, JavaScript, Bash, SQL, Solidity |
+| **Cloud & Infrastructure** | Linux, Ubuntu Server, AWS, Azure, Google Cloud |
+| **DevOps & Automation** | Docker, Kubernetes, Terraform, GitHub Actions, CI/CD |
+| **Servers & Networking** | Nginx, PM2, reverse proxies, TLS/SSL, firewall configuration |
+| **Backend** | Node.js, Express.js, Python, REST APIs |
 | **Frontend** | React, Tailwind, Ethers.js |
-| **Blockchain** | EVM, SVM |
 | **Databases** | PostgreSQL, MongoDB |
-| **DevOps** | PM2, Nginx, Ubuntu Server |
+| **Blockchain** | Solidity, Hardhat, Foundry, EVM, SVM |
+| **Monitoring & Operations** | Logs, health checks, process monitoring, backups |
 
 ---
 
@@ -52,9 +57,11 @@ I blend **technical precision** with **creative problem-solving**, building ever
 
 ###  Currently Exploring
 
-- Advanced on-chain automation systems  
-- Blockchain forensics & cybersecurity research  
-- Real-world integrations of decentralized finance  
+- Kubernetes, Helm, and container orchestration
+- Terraform and cloud infrastructure automation
+- CI/CD pipelines, GitOps, and deployment strategies
+- Cloud security, observability, and incident response
+- Scalable blockchain infrastructure and Web3 automation
 
 ---
 ---
